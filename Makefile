@@ -44,7 +44,7 @@ HARBOR_LDFLAGS := $(LDFLAGS) -X $(VPKG).Version=$(CALVER) -X $(VPKG).Commit=$(GI
 # Lint/format. Pinned so devs + CI run the SAME version; override
 # GOLANGCI_LINT=golangci-lint to use a PATH-installed binary instead of go run.
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_VERSION ?= v2.15.0
+GOLANGCI_VERSION ?= v2.16.0
 GOLANGCI_LINT ?= go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@$(GOLANGCI_VERSION)
 # Quality gates run over our code only; spike/ is experimental + holds a vendored
 # nebula source copy (lint/format/vet would be noise there).
